@@ -60,6 +60,28 @@ Recomenda-se a continuidade da utilização das ferramentas implementadas e a bu
 
 ---
 
+### 💰 Estimativas de Custo
+
+| Serviço AWS     | Tipo de Uso         | Custo Mensal Estimado |
+|-----------------|---------------------|-----------------------|
+| Amazon EC2      | t3.medium (on-demand) | ~US$ 35             |
+| Amazon S3       | 500 GB (Standard + Glacier) | ~US$ 6        |
+| Site-to-Site VPN| 2 conexões ativas    | ~US$ 36              |
+
+---
+
+### 📐 Tabelas de Comparação
+
+| Item                     | Infraestrutura Tradicional | Solução AWS         |
+|--------------------------|----------------------------|---------------------|
+| Custo Inicial            | Alto (servidores físicos)  | Baixo (on-demand)   |
+| Escalabilidade           | Limitada                   | Automática          |
+| Segurança de Dados       | Local e vulnerável         | Criptografia nativa |
+| Tempo de Implantação     | Semanas                    | Horas               |
+| Manutenção               | Manual e recorrente        | Automatizada        |
+
+---
+
 ## 📎 Anexos
 
 ### 📊 Diagramas Arquiteturais
